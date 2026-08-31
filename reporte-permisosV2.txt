@@ -1,5 +1,5 @@
 ============================================
-  AUDITORÍA DE PERMISOS — vie 28 ago 2026 17:52:48 -03
+  AUDITORÍA DE PERMISOS — lun 31 ago 2026 18:48:57 -03
 ============================================
 
 --- Usuario y grupo ---
@@ -21,5 +21,5 @@
   [OK]  Sin privilegios sudo
 
 ============================================
-Auditoría completada: /home/elizabeth/devops-TP02/reporte-permisos.txt
+Auditoría completada: /home/elizabeth/devops-TP02/reporte-permisosV2.txt
 ============================================
